@@ -1,0 +1,4 @@
+# Nautilus Trader backtest environment (uv venv, Python 3.12)
+nautilus_trader
+pandas>=2.0,<3.0
+numpy

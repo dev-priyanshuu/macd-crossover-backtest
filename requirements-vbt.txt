@@ -1,0 +1,7 @@
+# vectorbt backtest environment (uv venv, Python 3.12)
+# Also used to run scripts/download_data.py.
+vectorbt
+pandas>=2.0,<3.0
+numpy>=1.23,<2.1
+dukascopy-python
+tabulate

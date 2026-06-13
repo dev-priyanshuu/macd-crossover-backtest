@@ -1,0 +1,14 @@
+# uv virtual environments
+.venv-vbt/
+.venv-nautilus/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# MT5 installer (downloaded on demand; see mt5/MT5_SETUP.md)
+mt5/mt5setup.exe
+
+# Nautilus backtest catalog/cache if any
+catalog/
