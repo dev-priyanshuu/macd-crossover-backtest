@@ -179,3 +179,8 @@ sign of the headline return.
 - **Data source.** `yfinance` 1h history only reaches ~730 days back, so it can't
   cover 2023; switched to **Dukascopy** which serves arbitrary historical H1 bars
   with no API key, and committed the CSV for reproducibility.
+
+
+---
+
+Built by [Priyanshu Shukla](https://www.linkedin.com/in/priyanshu-shukla1217).
